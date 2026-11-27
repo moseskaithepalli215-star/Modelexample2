@@ -1,0 +1,29 @@
+:root { color-scheme: light; font-family: Inter, system-ui, Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f6fb; color: #172033; }
+.page { width: min(980px, 92%); margin: 44px auto; }
+header { text-align: center; margin-bottom: 30px; }
+.eyebrow { color: #5269c9; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 8px 0; font-size: clamp(32px, 5vw, 48px); }
+.subtitle, .hint, footer { color: #667085; }
+.workspace { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.draw-panel, .result-panel { background: white; border: 1px solid #e4e8f0; border-radius: 18px; padding: 24px; box-shadow: 0 8px 28px #1d2b4d0a; }
+.panel-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+h2 { margin: 0 0 18px; font-size: 20px; }
+h3 { margin-top: 24px; font-size: 15px; }
+.hint { font-size: 12px; }
+canvas { display: block; width: min(100%, 360px); height: auto; aspect-ratio: 1; margin: 0 auto; border: 2px solid #d9deea; border-radius: 12px; background: white; touch-action: none; cursor: crosshair; }
+.actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+button { border: 0; border-radius: 10px; padding: 11px 16px; font-weight: 700; cursor: pointer; }
+.secondary { background: #edf0f8; color: #34405c; }
+#status { font-size: 12px; color: #667085; }
+.prediction { min-height: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f6f7ff; border-radius: 14px; }
+.prediction-label { color: #667085; font-size: 13px; }
+#digit { font-size: 76px; line-height: 1.15; color: #4358bd; }
+#confidence { color: #667085; font-size: 13px; }
+.prob-row { display: grid; grid-template-columns: 18px 1fr 48px; align-items: center; gap: 10px; margin: 10px 0; font-size: 13px; }
+.track { height: 10px; background: #edf0f5; border-radius: 20px; overflow: hidden; }
+.fill { height: 100%; width: 0; background: #6175d8; border-radius: 20px; transition: width .15s ease; }
+.percent { text-align: right; color: #667085; font-variant-numeric: tabular-nums; }
+footer { text-align: center; font-size: 12px; margin: 24px 0; }
+@media (max-width: 720px) { .workspace { grid-template-columns: 1fr; } .page { margin: 28px auto; } }

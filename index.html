@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digit Sketchpad Recognizer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">MACHINE LEARNING • CNN</p>
+      <h1>Digit Sketchpad</h1>
+      <p class="subtitle">Draw a digit from 0 to 9 and watch the model predict it.</p>
+    </header>
+
+    <section class="workspace">
+      <div class="draw-panel">
+        <div class="panel-heading">
+          <h2>Your canvas</h2>
+          <span class="hint">Use your mouse, touchpad or touchscreen</span>
+        </div>
+        <canvas id="canvas" width="280" height="280"
+                aria-label="Drawing canvas"></canvas>
+        <div class="actions">
+          <button id="clear" class="secondary">Clear canvas</button>
+          <span id="status" role="status">Draw a digit to begin</span>
+        </div>
+      </div>
+
+      <div class="result-panel">
+        <h2>Prediction</h2>
+        <div class="prediction">
+          <span class="prediction-label">Recognized digit</span>
+          <strong id="digit">—</strong>
+          <span id="confidence">Waiting for a drawing</span>
+        </div>
+        <h3>Class probabilities</h3>
+        <div id="probabilities" class="probabilities"></div>
+      </div>
+    </section>
+    <footer>Model: Convolutional Neural Network trained on the built-in MNIST dataset.</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
